@@ -11,4 +11,4 @@
 
 Insiders version usually < 1 month ahead of Stable VScode, so it could mean that something was fixed in VSCode; but it could also mean that the problem was caused by a modified setting in `settings.json` file.
 
-### 5. Which settings of this extension have you modified?
+### 5. Which settings of this extension (`errorLens.*`) have you modified?
